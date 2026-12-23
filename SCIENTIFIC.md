@@ -41,12 +41,15 @@
 - **NCA — تحليل الشروط الضرورية:** Dul, J. (2016), *Organizational Research Methods*, 19(1).
 - **CTA-PLS — تحليل الرباعيات التأكيدي:** Gudergan, S. P., Ringle, C. M., Wende, S., & Will, A. (2008), *Journal of Business Research*, 61(12).
 - **CB-SEM (الأرجحية العظمى):** Jöreskog, K. G. (1969), *Psychometrika*, 34(2).
+- **CB-SEM، مؤشرات التعديل:** Sörbom, D. (1989), *Psychometrika*, 54(3), 371–384.
+- **CB-SEM، الاعتدالية متعددة المتغيرات:** Mardia, K. V. (1970), *Biometrika*, 57(3), 519–530.
+- **CB-SEM، فترات الثقة للآثار غير المباشرة:** MacKinnon, D. P., Lockwood, C. M., & Williams, J. (2004), *Multivariate Behavioral Research*, 39(1), 99–128.
 - **نماذج PROCESS:** Hayes, A. F. (2022), *Introduction to Mediation, Moderation, and Conditional Process Analysis*, 3rd ed., Guilford.
 
 ## التحقق من الموثوقية
 طُوبقت مخرجات البرنامج مع برنامج **SmartPLS 4** ومكتبة **seminr** (في لغة R) على النماذج نفسها
 والبيانات نفسها، جدولاً جدولاً، إلى ثلاث منازل عشرية: معاملات المسار، والأوزان، والتحميلات،
-وR²، وf²، وHTMT، وQ²، وSRMR، وBootstrapping، وMGA، وMICOM، والميول البسيطة.
+وR²، وf²، وHTMT، وQ²، وSRMR، وBootstrapping، وMGA، وMICOM، والميول البسيطة. وطُوبقت مخرجات CB-SEM مع حزمة **lavaan** على خمسة نماذج.
 
 واجتاز البرنامج قبل كل إطلاق فحصاً آلياً شاملاً يشغّل جميع التحليلات على النماذج المرجعية
 الأربعة المرفقة؛ تفاصيل آخر تشغيل في [docs/pre-release-diagnostics.md](docs/pre-release-diagnostics.md).
