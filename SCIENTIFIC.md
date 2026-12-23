@@ -27,6 +27,7 @@
 ## الاستدلال والتقييم التنبؤي
 - **Bootstrapping:** Davison, A. C., & Hinkley, D. V. (1997), *Bootstrap Methods and Their Application*; Streukens & Leroi-Werelds (2016), *EMJ*, 34(6).
 - **استدلال الملاءمة Bollen-Stine:** Bollen, K. A., & Stine, R. A. (1992), *Sociological Methods & Research*, 21(2).
+- **Bollen-Stine مع القيم المفقودة:** Enders, C. K. (2002), *Multivariate Behavioral Research*, 37(3), 359–377.
 - **Blindfolding وQ²:** Geisser, S. (1974), *Biometrika*, 61(1); Stone, M. (1974), *JRSS-B*, 36(2).
 - **PLSpredict:** Shmueli, G., et al. (2016), *JBR*, 69(10); Shmueli et al. (2019), *EJM*, 53(11).
 - **CVPAT:** Liengaard, B. D., et al. (2021), *Decision Sciences*, 52(2).
@@ -47,12 +48,17 @@
 - **CB-SEM، حدود الفرق في CFI بين نماذج ثبات القياس:** Cheung, G. W., & Rensvold, R. B. (2002), *Structural Equation Modeling*, 9(2), 233–255.
 - **CB-SEM، حدود الفرق في CFI وRMSEA:** Chen, F. F. (2007), *Structural Equation Modeling*, 14(3), 464–504.
 - **CB-SEM، ‏RMSEA للمجموعات المتعددة:** Steiger, J. H. (1998), *Structural Equation Modeling*, 5(4), 411–419.
+- **CB-SEM، القيم المفقودة FIML:** Enders, C. K., & Bandalos, D. L. (2001), *Structural Equation Modeling*, 8(3), 430–457.
+- **CB-SEM، التقدير المتين MLR:** Yuan, K.-H., & Bentler, P. M. (2000), *Sociological Methodology*, 30(1), 165–200.
+- **CB-SEM، فرق Chi-square المصحَّح:** Satorra, A., & Bentler, P. M. (2001), *Psychometrika*, 66(4), 507–514; Satorra, A., & Bentler, P. M. (2010), *Psychometrika*, 75(2), 243–248.
+- **CB-SEM، ‏GLS وULS وADF:** Browne, M. W. (1984), *British Journal of Mathematical and Statistical Psychology*, 37(1), 62–83.
+- **CB-SEM، التعديل بين المتغيرات الكامنة:** Lin, G.-C., Wen, Z., Marsh, H. W., & Lin, H.-S. (2010), *Structural Equation Modeling*, 17(3), 374–391; Wen, Z., Marsh, H. W., & Hau, K.-T. (2010), *Structural Equation Modeling*, 17(1), 1–22.
 - **نماذج PROCESS:** Hayes, A. F. (2022), *Introduction to Mediation, Moderation, and Conditional Process Analysis*, 3rd ed., Guilford.
 
 ## التحقق من الموثوقية
 طُوبقت مخرجات البرنامج مع برنامج **SmartPLS 4** ومكتبة **seminr** (في لغة R) على النماذج نفسها
 والبيانات نفسها، جدولاً جدولاً، إلى ثلاث منازل عشرية: معاملات المسار، والأوزان، والتحميلات،
-وR²، وf²، وHTMT، وQ²، وSRMR، وBootstrapping، وMGA، وMICOM، والميول البسيطة. وطُوبقت مخرجات CB-SEM مع حزمة **lavaan** على خمسة نماذج، وثبات القياس وفروق المسارات والقيود وتحليل المسار معها أيضاً، ومقارنة المجموعات مع المثال 24 المنشور في دليل مستخدم AMOS.
+وR²، وf²، وHTMT، وQ²، وSRMR، وBootstrapping، وMGA، وMICOM، والميول البسيطة. وطُوبقت مخرجات CB-SEM مع حزمة **lavaan** على خمسة نماذج، وثبات القياس وفروق المسارات والقيود وتحليل المسار معها أيضاً، ومقارنة المجموعات مع المثال 24 المنشور في دليل مستخدم AMOS. وتطابقت مع lavaan كذلك تقديرات MLR وGLS وADF وFIML والتعديل الكامن وأخطاؤها المعيارية وقيم Chi-square، في المجموعة الواحدة وفي المجموعات المتعددة، ومعها فروق Chi-square المصحَّحة في مستويات ثبات القياس. وفي ULS قورنت الأخطاء المعيارية بحساب مستقل، وطابق تقديره غير المقيَّد في المجموعات المتعددة التقدير المنفرد لكل مجموعة. واختبار Bollen-Stine مع القيم المفقودة لا تقدّمه lavaan، فاقتصر التحقق منه على مطابقته الاختبار المعتاد حين تكتمل البيانات.
 
 واجتاز البرنامج قبل كل إطلاق فحصاً آلياً شاملاً يشغّل جميع التحليلات على النماذج المرجعية
-الأربعة المرفقة؛ تفاصيل آخر تشغيل في [docs/pre-release-diagnostics.md](docs/pre-release-diagnostics.md).
+الخمسة المرفقة؛ تفاصيل آخر تشغيل في [docs/pre-release-diagnostics.md](docs/pre-release-diagnostics.md).
