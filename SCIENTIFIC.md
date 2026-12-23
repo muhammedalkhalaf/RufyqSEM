@@ -44,12 +44,15 @@
 - **CB-SEM، مؤشرات التعديل:** Sörbom, D. (1989), *Psychometrika*, 54(3), 371–384.
 - **CB-SEM، الاعتدالية متعددة المتغيرات:** Mardia, K. V. (1970), *Biometrika*, 57(3), 519–530.
 - **CB-SEM، فترات الثقة للآثار غير المباشرة:** MacKinnon, D. P., Lockwood, C. M., & Williams, J. (2004), *Multivariate Behavioral Research*, 39(1), 99–128.
+- **CB-SEM، حدود الفرق في CFI بين نماذج ثبات القياس:** Cheung, G. W., & Rensvold, R. B. (2002), *Structural Equation Modeling*, 9(2), 233–255.
+- **CB-SEM، حدود الفرق في CFI وRMSEA:** Chen, F. F. (2007), *Structural Equation Modeling*, 14(3), 464–504.
+- **CB-SEM، ‏RMSEA للمجموعات المتعددة:** Steiger, J. H. (1998), *Structural Equation Modeling*, 5(4), 411–419.
 - **نماذج PROCESS:** Hayes, A. F. (2022), *Introduction to Mediation, Moderation, and Conditional Process Analysis*, 3rd ed., Guilford.
 
 ## التحقق من الموثوقية
 طُوبقت مخرجات البرنامج مع برنامج **SmartPLS 4** ومكتبة **seminr** (في لغة R) على النماذج نفسها
 والبيانات نفسها، جدولاً جدولاً، إلى ثلاث منازل عشرية: معاملات المسار، والأوزان، والتحميلات،
-وR²، وf²، وHTMT، وQ²، وSRMR، وBootstrapping، وMGA، وMICOM، والميول البسيطة. وطُوبقت مخرجات CB-SEM مع حزمة **lavaan** على خمسة نماذج.
+وR²، وf²، وHTMT، وQ²، وSRMR، وBootstrapping، وMGA، وMICOM، والميول البسيطة. وطُوبقت مخرجات CB-SEM مع حزمة **lavaan** على خمسة نماذج، وثبات القياس وفروق المسارات والقيود وتحليل المسار معها أيضاً، ومقارنة المجموعات مع المثال 24 المنشور في دليل مستخدم AMOS.
 
 واجتاز البرنامج قبل كل إطلاق فحصاً آلياً شاملاً يشغّل جميع التحليلات على النماذج المرجعية
 الأربعة المرفقة؛ تفاصيل آخر تشغيل في [docs/pre-release-diagnostics.md](docs/pre-release-diagnostics.md).
