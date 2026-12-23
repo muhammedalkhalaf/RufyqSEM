@@ -13,6 +13,12 @@
 - **الموثوقية المركبة وrho_A:** Dijkstra & Henseler (2015); Jöreskog (1971).
 - **المتغيرات من الرتبة العليا (عاكس-تكويني، مرحلتان):** Sarstedt, M., Hair, J. F., Cheah, J.-H., Becker, J.-M., & Ringle, C. M. (2019), *Australasian Marketing Journal*, 27(3), 197–211; Becker, Klein & Wetzels (2012), *LRP*, 45(5–6).
 
+- **EFA، اختبار بارتليت للكروية:** Bartlett, M. S. (1950), *British Journal of Statistical Psychology*, 3(2), 77–85.
+- **EFA، كفاية العينة (KMO):** Kaiser, H. F., & Rice, J. (1974), *Educational and Psychological Measurement*, 34(1), 111–117.
+- **EFA، عدد العوامل بالقيمة الذاتية:** Kaiser, H. F. (1960), *Educational and Psychological Measurement*, 20(1), 141–151.
+- **EFA، تدوير Varimax:** Kaiser, H. F. (1958), *Psychometrika*, 23(3), 187–200.
+- **EFA، تدوير Promax:** Hendrickson, A. E., & White, P. O. (1964), *British Journal of Statistical Psychology*, 17(1), 65–70.
+
 ## النموذج البنائي
 - **حجم الأثر f²:** Cohen, J. (1988), *Statistical Power Analysis for the Behavioral Sciences*, 2nd ed.
 - **التعديل والوساطة المعدّلة:** Henseler, J., & Chin, W. W. (2010), *Structural Equation Modeling*, 17(1).
